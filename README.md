@@ -1,4 +1,6 @@
-![shield-one](./banner.svg?v=2)
+# shield-one
+
+
 
 
 `OS: Ubuntu | RHEL` • `Stack: Python 3.8+ | Ansible | systemd` • `Focus: CompTIA Security+`
