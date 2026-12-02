@@ -1,0 +1,23 @@
+<svg fill="none" viewBox="0 0 800 110" width="800" height="110" xmlns="http://w3.org">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://w3.org">
+      <style>
+        .ascii {
+          font-family: 'Courier New', Courier, monospace;
+          font-size: 13px;
+          line-height: 1.15;
+          font-weight: bold;
+          white-space: pre;
+        }
+        .purple { color: #a855f7; }
+        .blue   { color: #3b82f6; }
+        .teal   { color: #14b8a6; }
+      </style>
+      <div class="ascii"><span class="purple">  ____   _   _  ___  ___</span><span class="blue">__  _      ____         </span><span class="teal"> ___   _   _  _____ </span>
+<span class="purple"> / ___| | | | ||_ _|| __</span><span class="blue">__|| |    |  _ \       </span><span class="teal"> / _ \ | \ | || ____|</span>
+<span class="purple"> \___ \ | |_| | | | |  _</span><span class="blue">|  | |    | | | | _____</span><span class="teal">| | | ||  \| ||  _|  </span>
+<span class="purple">  ___) ||  _  | | | | |_</span><span class="blue">__ | |___ | |_| ||_____</span><span class="teal">| |_| || |\  || |___ </span>
+<span class="purple"> |____/ |_| |_||___||___</span><span class="blue">__||_____||____/       </span><span class="teal"> \___/ |_| \_||_____|</span></div>
+    </div>
+  </foreignObject>
+</svg>
