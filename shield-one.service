@@ -1,0 +1,13 @@
+[Unit]
+Description=shield-one SSH Intrusion Response Daemon
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/scripts/shield_one.py
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target

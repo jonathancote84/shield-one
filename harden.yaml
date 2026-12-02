@@ -1,0 +1,34 @@
+---
+- name: Baseline Linux Security Hardening
+  hosts: all
+  become: yes
+  tasks:
+    - name: Disable root login and password authentication over SSH
+      lineinfile:
+        path: /etc/ssh/sshd_config
+        regexp: "{{ item.regexp }}"
+        line: "{{ item.line }}"
+      loop:
+        - { regexp: '^#?PermitRootLogin', line: 'PermitRootLogin no' }
+        - { regexp: '^#?PasswordAuthentication', line: 'PasswordAuthentication no' }
+      notify: Restart SSH
+
+    - name: Configure UFW default deny and allow SSH/HTTP
+      ufw:
+        rule: "{{ item.rule }}"
+        port: "{{ item.port | default(omit) }}"
+        direction: "{{ item.direction | default(omit) }}"
+      loop:
+        - { rule: 'deny', direction: 'incoming' }
+        - { rule: 'allow', direction: 'outgoing' }
+        - { rule: 'allow', port: '22' }
+
+    - name: Enable UFW
+      ufw:
+        state: enabled
+
+  handlers:
+    - name: Restart SSH
+      service:
+        name: ssh
+        state: restarted
